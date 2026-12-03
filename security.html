@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Security | Brightwave Technologies</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="logo.png" alt="Brightwave Technologies logo">Brightwave</a>
+<nav><a href="index.html#product">Product</a><a href="security.html">Security</a><a href="index.html#company">Company</a></nav>
+</header>
+<main class="doc">
+<h1>Security at Brightwave</h1>
+<p class="meta">Last updated 1 November 2026</p>
+
+<h2>Certifications</h2>
+<p>Brightwave holds a SOC 2 Type II report covering the Security, Availability and Confidentiality criteria, and is certified to ISO/IEC 27001:2022. Customers can request our reports under NDA.</p>
+
+<h2>Hosting and data residency</h2>
+<p>Brightwave Ledger runs on Amazon Web Services in the Mumbai region (ap-south-1), with backups replicated to the Hyderabad region (ap-south-2). Customer data stays in India.</p>
+
+<h2>Encryption</h2>
+<p>All customer data is encrypted at rest with AES-256 using AWS KMS-managed keys, and in transit with TLS 1.2 or higher. Vendor bank account numbers are additionally encrypted at the field level.</p>
+
+<h2>Access control</h2>
+<p>Employees sign in through single sign-on with Google Workspace and enforced multi-factor authentication. Production access is limited to the on-call engineering team, granted just in time and logged. We review user access every quarter.</p>
+
+<h2>Backups and business continuity</h2>
+<p>Production databases are backed up continuously with point-in-time recovery, plus daily snapshots kept for 35 days. Our recovery time objective is 4 hours and our recovery point objective is 1 hour. We test restores every quarter and run a disaster recovery exercise every year.</p>
+
+<h2>Application security</h2>
+<p>Code changes are peer reviewed and scanned for vulnerabilities before release. An independent firm runs a penetration test every year, and critical findings are fixed within 7 days.</p>
+
+<h2>Incident response</h2>
+<p>We keep a documented incident response plan and notify affected customers of a confirmed security incident involving their data within 72 hours.</p>
+
+<h2>Single sign-on for customers</h2>
+<p>Customers on the Business and Enterprise plans can sign in to Brightwave Ledger with SAML 2.0 single sign-on through Okta, Microsoft Entra ID or Google Workspace.</p>
+
+<h2>Uptime</h2>
+<p>We commit to 99.9% monthly uptime for Brightwave Ledger and publish planned maintenance at least 48 hours in advance by email.</p>
+
+<h2>Contact</h2>
+<p>Report a security concern to security@brightwave-demo.example.</p>
+</main>
+<footer>
+<div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="security.html">Security</a></div>
+<div>© 2026 Brightwave Technologies Private Limited, Bengaluru, India.</div>
+<div>This is a demo website for Scrut product demonstrations. Brightwave is not a real company.</div>
+</footer>
+</body>
+</html>
